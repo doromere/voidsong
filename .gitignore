@@ -1,0 +1,25 @@
+# Download / release artifacts (not source — do not track)
+google_drive/
+*.zip
+extracted/
+scripts_rpa/
+
+# Compiled / cached files (rebuilt by the engine)
+__pycache__/
+*.pyc
+*.rpyc
+*.rpyb
+game/cache/
+
+# Local scratch / translation helpers
+tr_*.json
+*_tr.json
+translation_units.json
+tl_tool.py
+translate_batch.py
+
+# Saves and runtime state
+game/saves/
+
+# Runtime logs
+log.txt
