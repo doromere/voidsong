@@ -1,0 +1,13 @@
+*.rpyc
+*.rpymc
+*.rpyb
+*.bak
+*~
+__pycache__/
+cache/
+saves/
+log.txt
+errors.txt
+traceback.txt
+.DS_Store
+Thumbs.db
